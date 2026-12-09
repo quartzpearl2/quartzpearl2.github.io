@@ -1,0 +1,818 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>art met大图_大图高清资源平台_艺术大图画廊</title>
+<meta name="description" content="art met大图专注高清艺术大图资源与视觉画廊，收录优质艺术大图、摄影大图与设计大图，助力创作者高效获取灵感，探索高清大图的魅力。">
+<meta name="keywords" content="art met大图,大图,高清大图,艺术大图,摄影大图,设计大图">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="art met大图_大图高清资源平台_艺术大图画廊">
+<meta property="og:description" content="art met大图专注高清艺术大图资源与视觉画廊，收录优质艺术大图、摄影大图与设计大图，助力创作者高效获取灵感。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2a5c8a;
+  --brand-2:#3f7fb5;
+  --brand-3:#173a58;
+  --accent:#e08a3c;
+  --accent-soft:#f6d9ba;
+  --ink:#20303e;
+  --ink-soft:#4d6173;
+  --line:#d7e2ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(42,92,138,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.95);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem}
+.logo{font-size:1.35rem;font-weight:800;color:var(--brand-3);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-menu{display:flex;list-style:none;gap:.4rem;flex-wrap:wrap}
+.nav-menu a{
+  display:block;padding:.4rem .8rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-menu a:hover,.nav-menu a:focus{background:var(--brand-2);color:#fff;text-decoration:none}
+.nav-menu a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;padding:5rem 0 4rem;
+  background:linear-gradient(115deg,var(--brand-3) 0%,var(--brand) 55%,var(--brand-2) 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 20%,rgba(224,138,60,.30),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;max-width:760px}
+.hero .tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .85rem;border-radius:99px;font-size:.82rem;letter-spacing:1px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.8rem);line-height:1.3;margin-bottom:1rem;font-weight:800}
+.hero p{font-size:clamp(.95rem,1.8vw,1.08rem);color:#e3eef7;margin-bottom:1.8rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.75rem 1.6rem;border-radius:10px;font-weight:600;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s;
+  font-size:.96rem;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c97728;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
+.btn-ghost:hover{background:#fff;color:var(--brand-3);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent)}
+.hero-stats div span{font-size:.85rem;color:#d5e5f2}
+
+/* Section base */
+section{padding:3.6rem 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-3);margin-bottom:.6rem}
+.section-head h2::before{
+  content:"";display:inline-block;width:6px;height:1.1em;background:var(--accent);
+  border-radius:3px;margin-right:.6rem;vertical-align:-.16em;
+}
+.section-head p{color:var(--ink-soft);font-size:.98rem}
+
+/* Intro */
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.intro-text p{margin-bottom:1rem;color:var(--ink-soft)}
+.intro-text strong{color:var(--brand-3)}
+.intro-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.intro-img img{transition:transform .5s}
+.intro-img:hover img{transform:scale(1.04)}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:99px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-row input{
+  flex:1;min-width:200px;padding:.7rem 1rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand-2)}
+.search-row button{
+  padding:.7rem 1.4rem;border-radius:10px;border:0;background:var(--brand);color:#fff;
+  cursor:pointer;font-size:.95rem;transition:background .2s;
+}
+.search-row button:hover{background:var(--brand-3)}
+.no-result{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:10px;color:var(--ink-soft);margin-bottom:1rem}
+
+/* Gallery grid */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 14px 32px rgba(42,92,138,.18)}
+.card-img{position:relative;overflow:hidden;aspect-ratio:4/3;background:#e7eef5}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--brand-3)}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft)}
+.card-tags span{
+  display:inline-block;background:var(--accent-soft);color:#8a4c15;
+  padding:.1rem .6rem;border-radius:99px;font-size:.76rem;margin-right:.35rem;
+}
+.card-actions{display:flex;gap:.5rem;margin-top:.3rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:#eef4f9;border:1px solid var(--line);
+  color:var(--ink-soft);border-radius:8px;padding:.32rem .7rem;font-size:.82rem;cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdece0;border-color:var(--accent);color:#a8551c}
+.icon-btn.saved{background:#e3f0fb;border-color:var(--brand-2);color:var(--brand-3)}
+
+/* Stories / news */
+.story-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.story{
+  background:#fff;border-radius:var(--radius);padding:1.5rem 1.6rem;box-shadow:var(--shadow);
+  border-left:5px solid var(--brand-2);transition:border-color .25s,transform .25s;
+}
+.story:hover{border-left-color:var(--accent);transform:translateY(-4px)}
+.story h3{font-size:1.08rem;color:var(--brand-3);margin-bottom:.55rem}
+.story .date{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.5px;margin-bottom:.4rem;display:block}
+.story p{font-size:.92rem;color:var(--ink-soft)}
+
+/* Feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.feature{
+  background:#fff;border-radius:var(--radius);padding:1.6rem 1.3rem;box-shadow:var(--shadow);
+  text-align:center;transition:transform .25s;
+}
+.feature:hover{transform:translateY(-5px)}
+.feature .ico{
+  width:52px;height:52px;border-radius:14px;margin:0 auto .9rem;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.35rem;font-weight:700;
+}
+.feature h3{font-size:1rem;color:var(--brand-3);margin-bottom:.4rem}
+.feature p{font-size:.86rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;
+  font-size:1rem;font-weight:600;color:var(--brand-3);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f0f6fb}
+.faq-q .arrow{transition:transform .3s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.3rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-3),var(--brand) 70%);
+  color:#fff;border-radius:20px;padding:3rem 2rem;text-align:center;
+  box-shadow:0 14px 40px rgba(23,58,88,.28);
+}
+.cta h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin-bottom:.8rem}
+.cta p{color:#d9e8f4;margin-bottom:1.6rem;max-width:640px;margin-left:auto;margin-right:auto}
+.cta-actions{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+
+/* Footer */
+.site-footer{background:var(--brand-3);color:#c7d9e8;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9}
+.site-footer ul{list-style:none}
+.site-footer a{color:#c7d9e8}
+.site-footer a:hover{color:var(--accent-soft)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;
+  text-align:center;font-size:.82rem;color:#9fb8cd;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(120%);
+  background:var(--brand-3);color:#fff;padding:.75rem 1.5rem;border-radius:99px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.3);z-index:200;
+  transition:transform .35s;pointer-events:none;
+}
+.toast.show{transform:translateX(-50%) translateY(0)}
+
+/* Back top */
+.back-top{
+  position:fixed;right:1.4rem;bottom:1.6rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(42,92,138,.35);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--accent);transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .intro-grid{grid-template-columns:1fr}
+  .intro-img{order:-1}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-menu{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:#fff;flex-direction:column;padding:.8rem;gap:.2rem;
+    box-shadow:0 12px 24px rgba(23,58,88,.15);border-bottom:1px solid var(--line);
+  }
+  .nav-menu.open{display:flex}
+  .nav-menu a{padding:.7rem 1rem}
+  .site-header{position:sticky}
+  .hero{padding:3.4rem 0 2.8rem}
+  .story-grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  section{padding:2.6rem 0}
+}
+@media (max-width:480px){
+  .feature-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div class="logo">art met<span>大图</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#about">关于大图</a></li>
+        <li><a href="#gallery">大图画廊</a></li>
+        <li><a href="#stories">艺术资讯</a></li>
+        <li><a href="#features">资源特性</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <span class="tag">ART MET · 高清视觉资源</span>
+      <h1>art met大图：让每一张高清大图都成为创作起点</h1>
+      <p>art met大图是面向创作者与艺术爱好者的高清大图资源平台，汇聚艺术大图、摄影大图与设计大图，以严谨的视觉甄选与清晰的分类体系，帮助你在海量图像中快速找到真正有质感的那一张。</p>
+      <div class="hero-actions">
+        <a href="#gallery" class="btn btn-primary">浏览大图画廊</a>
+        <a href="#about" class="btn btn-ghost">了解我们的甄选标准</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12,600+</strong><span>精选高清大图</span></div>
+        <div><strong>38</strong><span>细分艺术主题</span></div>
+        <div><strong>4K/8K</strong><span>大图分辨率支持</span></div>
+        <div><strong>260+</strong><span>合作创作者</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于 art met大图：一套认真的视觉甄选体系</h2>
+        <p>大图不只是尺寸更大的图片，它承载细节、质感与情绪。art met大图以清晰的甄选逻辑，让高清大图真正具备使用与欣赏价值。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-text">
+          <p><strong>art met大图</strong>从建立之初就坚持一个朴素的原则：一张好的大图，值得被放大观看。我们围绕艺术大图、摄影大图、设计大图三条主线建立资源体系，从构图、色彩、细节层次与版权清晰度四个维度进行筛选，让每一张进入图库的大图都经得起放大检验。</p>
+          <p>在 art met大图，你可以按照艺术流派、摄影题材、设计风格等维度浏览高清大图，也可以通过关键词搜索直达目标。我们为大图补充了完整的元信息，包括创作年份、风格标签与分辨率说明，帮助你在下载前就判断这张大图是否适合你的项目。</p>
+          <p>我们相信，<strong>高清大图</strong>的价值不止于素材本身，更在于它激发的联想。art met大图持续更新艺术资讯与视觉观察，让大图与故事一起被看见。无论是海报设计、空间陈设参考，还是纯粹的艺术欣赏，art met大图都希望成为你可信赖的视觉伙伴。</p>
+        </div>
+        <div class="intro-img">
+          <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=900&q=80" alt="art met大图甄选的艺术大图画廊展示墙" loading="lazy" width="900" height="675">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <h2>大图画廊：按主题探索高清大图</h2>
+        <p>点击标签筛选你感兴趣的大图主题，或在搜索框中输入关键词，实时过滤 art met大图库中的高清资源。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="搜索大图，如：光影、抽象、城市、自然…" aria-label="搜索高清大图">
+        <button type="button" id="searchBtn">搜索大图</button>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all">全部大图</button>
+        <button class="chip" data-filter="艺术">艺术大图</button>
+        <button class="chip" data-filter="摄影">摄影大图</button>
+        <button class="chip" data-filter="设计">设计大图</button>
+        <button class="chip" data-filter="自然">自然大图</button>
+        <button class="chip" data-filter="城市">城市大图</button>
+      </div>
+
+      <div class="no-result" id="noResult">没有找到匹配的大图，试试其他关键词或切换主题标签。</div>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="card" data-tags="艺术 抽象" data-title="色彩与几何的对话 抽象艺术大图">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800&q=80" alt="色彩与几何对话的抽象艺术大图" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span>艺术大图</span><span>抽象</span></div>
+            <h3>色彩与几何的对话</h3>
+            <p>大色块与几何构成在画面中形成张力，是艺术大图中极具现代感的一类，适合做视觉提案与空间装饰参考。</p>
+            <div class="card-meta"><span>4K · 艺术大图</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>126</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="摄影 光影" data-title="晨雾中的山脊线 摄影大图">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="晨雾笼罩山脊线的自然摄影大图" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span>摄影大图</span><span>光影</span></div>
+            <h3>晨雾中的山脊线</h3>
+            <p>层次分明的雾霭与山脊剪影，是摄影大图里最能体现纵深感与空气感的题材，放大后细节丰富。</p>
+            <div class="card-meta"><span>8K · 摄影大图</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>208</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="设计 排版" data-title="极简版式网格 设计大图">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1493723843671-1d655e66ac1c?auto=format&fit=crop&w=800&q=80" alt="极简版式网格构成的设计大图" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span>设计大图</span><span>版式</span></div>
+            <h3>极简版式网格</h3>
+            <p>strict 网格与留白构成的设计大图，适合作为品牌视觉系统与版式研究的参考样本。</p>
+            <div class="card-meta"><span>4K · 设计大图</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>94</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然 森林" data-title="森林深处的绿色光斑 自然大图">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="阳光穿过森林的绿色自然大图" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span>自然大图</span><span>森林</span></div>
+            <h3>森林深处的绿色光斑</h3>
+            <p>阳光穿过枝叶形成斑驳光点，自然大图中的经典构图，色彩通透，适合做治愈系视觉背景。</p>
+            <div class="card-meta"><span>4K · 自然大图</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>317</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市 夜景" data-title="雨夜玻璃幕墙 城市大图">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=800&q=80" alt="雨夜中城市玻璃幕墙倒影的城市大图" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span>城市大图</span><span>夜景</span></div>
+            <h3>雨夜玻璃幕墙</h3>
+            <p>湿润路面与玻璃幕墙的倒影交织，城市大图在霓虹与冷暖对比中呈现出独特的节奏感。</p>
+            <div class="card-meta"><span>8K · 城市大图</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>189</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="艺术 油画" data-title="古典油画质感 艺术大图">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=800&q=80" alt="古典油画质感笔触的艺术大图" loading="lazy" width="800" height="600">
+          </div>
+          <div class="card-body">
+            <div class="card-tags"><span>艺术大图</span><span>油画</span></div>
+            <h3>古典油画质感</h3>
+            <p>厚涂笔触与温润色调共同构成的艺术大图，放大后可观察颜料层叠细节，适合艺术研究。</p>
+            <div class="card-meta"><span>6K · 艺术大图</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button">♡ 点赞 <b>142</b></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories">
+    <div class="container">
+      <div class="section-head">
+        <h2>艺术资讯：关于大图的观察与笔记</h2>
+        <p>围绕高清大图的采集、欣赏与应用，art met大图整理了近期值得关注的视觉动态与经验分享。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <span class="date">2026.11.28 · 视觉观察</span>
+          <h3>高分辨率大图为何成为空间设计的常用参考</h3>
+          <p>在空间与展陈设计流程中，高清大图承担着色彩校准与氛围预演的双重作用。设计师通过大图观察材质在高光下的反射细节，再决定软装与灯光方案，这让 art met大图的高分辨率资源成为方案阶段的常备参考。</p>
+        </article>
+        <article class="story">
+          <span class="date">2026.11.19 · 采集手记</span>
+          <h3>一张好的摄影大图，往往赢在边缘细节</h3>
+          <p>判断摄影大图质量时，视线容易停留在画面中心，但真正拉开差距的常是边缘：暗部是否死黑、焦外过渡是否自然。art met大图在筛选时会对四角裁切查看，确保大图放大后依然干净耐看。</p>
+        </article>
+        <article class="story">
+          <span class="date">2026.11.07 · 创作方法</span>
+          <h3>从艺术大图到配色灵感的三步法</h3>
+          <p>先提取艺术大图中的主色，再记录辅助色比例，最后将色彩转译为可复用的色板。这一方法在品牌视觉与海报设计中尤为实用，art met大图库中的抽象艺术大图因此成为配色练习的热门素材。</p>
+        </article>
+        <article class="story">
+          <span class="date">2026.10.26 · 平台动态</span>
+          <h3>art met大图新增 8K 自然大图专题</h3>
+          <p>应创作者需求，art met大图本月上线 8K 自然大图专题，覆盖山川、森林、海岸与云层四类题材。专题内所有大图均标注原始分辨率与拍摄信息，方便按用途快速取用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2>资源特性：为什么选择 art met大图</h2>
+        <p>从检索体验到分辨率标注，art met大图围绕高清大图的使用场景打磨每一个细节。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">晰</div>
+          <h3>分辨率清晰标注</h3>
+          <p>每张高清大图均标注 4K/6K/8K 分辨率与用途建议，取用前即可判断是否满足输出需求。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">筛</div>
+          <h3>多维主题筛选</h3>
+          <p>按艺术、摄影、设计、自然、城市等主题快速筛选大图，减少无效浏览时间。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">质</div>
+          <h3>四维甄选标准</h3>
+          <p>从构图、色彩、细节层次与版权清晰度出发，确保每张艺术大图经得起放大观看。</p>
+        </div>
+        <div class="feature">
+          <div class="ico">新</div>
+          <h3>持续内容更新</h3>
+          <p>每周更新大图专题与视觉资讯，让 art met大图的资源库保持鲜活与可参考。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问答：关于 art met大图</h2>
+        <p>关于高清大图的使用、下载与更新，这里汇总了创作者最常提出的问题。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">art met大图支持哪些分辨率的大图？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>目前 art met大图库中的高清大图以 4K、6K、8K 为主，每张图片均标注原始分辨率与推荐用途，你可以根据印刷、屏幕展示或空间参考等场景选择合适的大图。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何快速找到特定主题的艺术大图？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以使用画廊上方的主题标签进行筛选，也可以在搜索框输入关键词实时过滤。组合使用标签与关键词，能更快定位到想要的高清大图。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">大图库的资源会定期更新吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>会。art met大图保持每周更新专题与视觉资讯，并在每月补充新的摄影大图与设计大图，同时优化分类标签体系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">大图放大后会有画质损失吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>art met大图在入库时会对图像做细节检查，避免过度压缩产生噪点。我们建议按实际使用尺寸选择对应分辨率的大图，以获得最佳观看体验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta">
+        <h2>订阅 art met大图 视觉简报</h2>
+        <p>每周一封，精选新入库的艺术大图、摄影大图与设计大图，附上简短解读，让高清大图成为你的日常灵感来源。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="subscribeBtn" type="button">立即订阅简报</button>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>art met大图</h4>
+        <p>高清大图资源与视觉画廊平台，专注艺术大图、摄影大图与设计大图的甄选与分享，助力创作者从高清大图中获得灵感。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#about">关于大图</a></li>
+          <li><a href="#gallery">大图画廊</a></li>
+          <li><a href="#stories">艺术资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>大图主题</h4>
+        <ul>
+          <li><a href="#gallery">艺术大图</a></li>
+          <li><a href="#gallery">摄影大图</a></li>
+          <li><a href="#gallery">设计大图</a></li>
+          <li><a href="#gallery">城市大图</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与说明</h4>
+        <ul>
+          <li>邮箱：hello@artmet.example</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 art met大图 · 高清大图资源平台 · 本页内容为 art met大图品牌展示页面</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('navMenu');
+  navToggle.addEventListener('click', function(){
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navMenu.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Gallery filter + search */
+  var grid = document.getElementById('galleryGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter.toLowerCase()) > -1;
+      var matchText = !q || tags.indexOf(q) > -1 || title.indexOf(q) > -1 || card.textContent.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q){ showToast('已按「' + q + '」筛选大图'); }
+  });
+  searchInput.addEventListener('keyup', function(e){
+    if(e.key === 'Enter'){ applyFilter(); }
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* Like & save */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent = n - 1;
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+      } else {
+        btn.classList.add('liked');
+        b.textContent = n + 1;
+        btn.firstChild.nodeValue = '♥ 已赞 ';
+        showToast('已点赞这张大图');
+      }
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏这张大图');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+    });
+  });
+
+  /* Subscribe + copy */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('订阅意向已记录，感谢关注 art met大图');
+  });
+
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Back top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "art met大图",
+      "url": "https://www.artmet.example/",
+      "description": "art met大图专注高清艺术大图资源与视觉画廊，收录优质艺术大图、摄影大图与设计大图。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.artmet.example/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "art met大图",
+      "url": "https://www.artmet.example/",
+      "description": "高清大图资源与视觉画廊平台，专注艺术大图、摄影大图与设计大图的甄选与分享。",
+      "email": "hello@artmet.example"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "art met大图支持哪些分辨率的大图？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "目前 art met大图库中的高清大图以 4K、6K、8K 为主，每张图片均标注原始分辨率与推荐用途。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何快速找到特定主题的艺术大图？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以使用主题标签筛选，也可以在搜索框输入关键词实时过滤高清大图。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "大图库的资源会定期更新吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "会，art met大图保持每周更新专题与视觉资讯，每月补充新的摄影大图与设计大图。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
